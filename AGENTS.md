@@ -1308,6 +1308,13 @@ When performing investment analysis:
 6. Store raw data in appropriate directories before analysis
 7. Never skip the documentation step - analysis without proper documentation is incomplete
 
+### Committing and pushing (decided by Luke, 2 Dec 2026)
+
+- **Documents: commit and push without asking.** This covers diary entries, notes, analysis documents, READMEs, `STALE.md`, `consolidated/` files and saved filings. Luke has said repeatedly that this is not code.
+- **Code: ask first.** Anything in `scripts/`, `model/` scripts and the `lib-*.js` files needs Luke's yes before it is committed.
+- **How:** stage specific files only (never `git add -A`), join git commands with `&&`, check for conflict markers, `git pull --rebase`, never force-push, and end commits with the attribution trailer the session gives.
+- **Position sizes are never recorded in this repo** (decided 24 Nov 2026): `STALE.md` and the READMEs say only whether a name is held, not how many units or at what price.
+
 ### For Data Collection
 - Use web scraping framework (see above) to automate data collection where possible
 - Respect robots.txt and rate limits
