@@ -19,7 +19,7 @@ Amazon.com, Inc. is the world's largest e-commerce and cloud computing company. 
 |---|---|
 | Price (1 Dec 2026 close) | $262.48 |
 | Market cap | $2.84tn (cover shares) to $2.87tn (diluted) |
-| P/E, P/S (trailing to 30 Sep 2026) | 21.1x to 21.3x, 3.6x on revenue of $797.5bn and net income of $134.8bn |
+| P/E, P/S (trailing to 30 Sep 2026) | 21.1x to 21.3x, 3.6x on revenue of $797.5bn and net income of $134.8bn. **The P/E is flattered:** about 46% of nine-month pre-tax income is non-operating, mostly a $62.9bn unrealised gain on its Anthropic stake; operating income was $79.4bn |
 | Operating income, nine months | $79.4bn (2025: $55.0bn); Q3 $28.1bn (2025: $17.4bn) |
 | Operating cash flow, nine months | $113.8bn (2025: $85.1bn) |
 | Purchases of property and equipment, nine months | $175.7bn (2025: $92.3bn); free cash flow about –$61.8bn |
