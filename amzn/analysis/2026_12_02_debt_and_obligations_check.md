@@ -16,7 +16,7 @@ Run under the sixth standard table in [AGENTS.md](../../AGENTS.md), with the che
 | Cash and liquidity | Cash $55.8bn plus marketable securities $58.4bn = **$114.2bn** (Dec 2025: $86.8bn + $36.2bn = $123.0bn). | Balance sheet facts |
 | Cash generation vs spending | Operating cash flow nine months $113.8bn (2025: $85.1bn; trailing twelve months $168.3bn). Purchases of property and equipment **$175.7bn** (2025: $92.3bn). Free cash flow (operating cash flow less that line) about **–$61.8bn** (2025: about –$7.2bn). | Cash flow facts |
 | Equity | $613.6bn (Dec 2025: $411.1bn, up $202.5bn). The rise is net income $113.6bn, other comprehensive income $74.0bn (mostly net unrealised gains on available-for-sale debt securities, $75.5bn) and paid-in capital $14.9bn (stock compensation $15.5bn). About $62.9bn of the net income and most of the other comprehensive income come from marks on its **Anthropic** holdings; see below. | Balance sheet and income statement facts, 10-Q investments note |
-| Off balance sheet | Unconditional purchase obligations are tagged but the amounts were not extracted. | Not extracted |
+| Off balance sheet and commitments | A financing facility for Anthropic of up to $20.0bn, now **$15.0bn** after the Series H purchase, becoming available as compute milestones are met; the OpenAI and Anthropic arrangements are described in the [Anthropic stake note](2026_12_02_anthropic_stake.md). Unconditional purchase obligations are tagged but the amounts were not extracted. | 10-Q investments note |
 
 ## Reading it
 
@@ -28,10 +28,12 @@ Nine-month 2026 income before tax was $147.6bn, of which **$79.4bn is operating 
 
 Two consequences:
 - **The trailing P/E of about 21 is flattered.** About 46% of nine-month pre-tax income is non-operating, and these are unrealised, non-cash gains. The cash-flow figures above are not affected by them.
-- **The marks will follow Anthropic's value.** The diary has Anthropic listing on Nasdaq on 19 Nov at $83 and trading near or below that later, after Amazon's 30 Sep mark. I have not checked the size of the stake or how the market price compares with the carrying value (inference only).
+- **The marks will follow Anthropic's value.** Anthropic listed on 19 Nov at $83 and closed at $111.78 on 2 Dec. Amazon's stake is carried at $238.7bn; the [Anthropic stake note](2026_12_02_anthropic_stake.md) compares that with the listed price. How the listed price reaches Amazon's accounts has not been checked.
 
 The 10-Q also records that AWS and OpenAI expanded their commitment by $100bn over eight years (Q1 2026, on top of an existing $38bn), and AWS and Anthropic by more than $100bn over ten years (Q2 2026), with both including contractual obligations related to the performance of AWS chips. I have not read the terms.
 
 See also the [CoreWeave refinancing watch](../../crwv/analysis/2026_11_25_refinancing_watch.md), where the same spending is financed at a much higher cost.
 
-**Still open:** the size of the Anthropic stake and what the November listing does to the mark, credit facilities and commercial paper, purchase obligations, buybacks, converts, the delayed-draw loan's status, and the interest rates on the new issues.
+**Where the borrowing went:** about $60bn of 2026 cash went into OpenAI ($50.0bn) and Anthropic ($10.0bn) preferred stock, on top of the capex gap, so roughly half of the new debt funded investments in AI labs, not data centres. See the [Anthropic stake note](2026_12_02_anthropic_stake.md). The stake is carried at $238.7bn and would be worth about $389bn at Anthropic's 2 Dec close (rough, before lock-up and the ownership cap).
+
+**Still open:** how Amazon will account for the listed price in Q4, credit facilities and commercial paper, purchase obligations, buybacks, converts, the delayed-draw loan's status, and the interest rates on the new issues.
