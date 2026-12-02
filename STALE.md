@@ -1,6 +1,6 @@
 # Data Staleness Table
 
-**Last updated: 2026-11-24**
+**Last updated: 2026-12-02**
 
 This table tracks how current each covered company's data is, based on the latest quarterly/period document present in its `quarterly/` or `financials/` directory. Regenerate periodically (suggest monthly, or before any cross-portfolio review) by checking the latest filename/period in each ticker folder against the current date.
 
@@ -29,7 +29,7 @@ Sorted most stale → most current as of the last-updated date above.
 | **CAT** | Caterpillar | Yes (from 2026-11-24) | Q3 2026 (9/30/2026) | `cat/quarterly/2026_Q3_10q.htm` (+ facts TSV and ratio inputs); `analysis/2026_11_24_debt_and_obligations_check.md` | ✅ Data fresh, analysis docs stale (Oct 2025) — 10-Q to 30 Sep 2026; P/E ~21.2, P/S ~3.2; about $45bn debt, mostly the finance arm |
 | **CVCO** | Cavco Industries | No (watchlist) | FY2026 Q2 (~Sep 2025) | `2025_Q2_transcript.txt` | ⚠️ Very stale |
 | **AAPL** | Apple | Yes | FY2026 Q4 (9/26/2026) | `aapl/analysis/2026_11_delta_analysis.md` (8-K Ex 99.1; 10-K not yet reconciled) | ✅ Fresh — FQ4 printed 2 Nov 2026; rev $114.5B (+12%), iPhone +17.5%, FY FCF ~$136B; no thesis doc yet |
-| **AMZN** | Amazon | Yes | Q3 2026 (9/30/2026) | `amzn/analysis/2026_10_delta_analysis.md` (8-K Ex 99.1; 10-Q not yet reconciled) | ✅ Fresh — Q3 printed 29 Oct 2026; AWS +39%, OI $28.1B |
+| **AMZN** | Amazon | Yes | Q3 2026 (9/30/2026) | `amzn/quarterly/2026_Q3_10q.htm` (+ facts TSV and ratio inputs); `amzn/analysis/2026_12_02_debt_and_obligations_check.md` | ✅ Data fresh, analysis docs stale (Jan 2026 + Sep/Oct deltas) — Q3 printed 29 Oct; AWS +39%, OI $28.1B; long-term debt $180.9B (from $68.8B at Dec); P/E ~21, P/S ~3.6 |
 | **DASH** | DoorDash | — | 2025 Q3 | `2025_Q3_press_release.md` | Stale |
 | **DRO** | DroneShield | Yes | 1H 2026 (30 Jun 2026) | `quarterly/2026_H1_4d_notes.md` | Fresh |
 | **LYB** | LyondellBasell | — | 2025 Q3 | `2025_Q3_press_release.txt` | Stale |

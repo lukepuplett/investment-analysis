@@ -1,0 +1,27 @@
+# AMZN — Debt and obligations check (2 Dec 2026)
+
+Run under the sixth standard table in [AGENTS.md](../../AGENTS.md), with the checks described in [LESSONS_AND_MITIGATIONS.md](../../LESSONS_AND_MITIGATIONS.md). Source: Form 10-Q for the quarter ended 30 Sep 2026, filed 30 Oct 2026, accession 0001018724-26-000040, saved as [../quarterly/2026_Q3_10q.htm](../quarterly/2026_Q3_10q.htm) with [facts](../quarterly/2026_Q3_10q_facts.tsv) and [ratio inputs](../quarterly/2026_Q3_10q_ratio_inputs.json) (made by `scripts/edgar_snapshot.py`). Amazon is held (flag only; no position size is recorded in this repo). The Jan 2026 analysis documents and the Sep and Oct delta notes predate or did not use this data and have not been rewritten.
+
+**The headline:** long-term debt rose from **$68.8bn at 31 Dec 2025 to $180.9bn at 30 Sep 2026**, an increase of $112.1bn in nine months, to pay for purchases of property and equipment that almost doubled.
+
+| Check | Figure | Source |
+|---|---|---|
+| Instruments | Long-term debt $180.9bn ($6.8bn current, $173.1bn non-current; Dec 2025 $68.8bn). Nine-month proceeds from long-term debt **$115.1bn** (2025: $0.7bn), repayments $2.8bn. Largest tagged issues, by face amount: March 2026 senior unsecured notes $37.0bn, July 2026 US-dollar notes $25.0bn, 2021 notes $18.5bn, 2017 notes $17.0bn, 2025 notes $15.0bn, March 2026 euro notes $14.5bn, June 2026 Canadian-dollar notes $14.0bn. A delayed-draw term loan of $17.5bn is tagged at 30 Jun 2026 (its status at 30 Sep was not extracted). Short-term borrowings outstanding only $0.4bn (gross short-term proceeds $20.7bn, repayments $19.6bn). | Debt note facts, cash flow statement |
+| Maturity ladder | Principal and interest as tagged: rest of FY2026 $1.4bn; years one to four $16.6bn, $19.6bn, $39.2bn and $12.5bn; **after year four $205.0bn**. Total about $294bn. Most of it falls due after four years, so the near-term wall is small. | Maturity facts |
+| Leases | Operating lease liabilities $100.3bn (Dec 2025: $89.3bn); finance lease liabilities $14.5bn (Dec 2025: $12.3bn). | Lease facts |
+| Total claims ahead of equity | About **$296bn**: debt $180.9bn + short-term $0.4bn + finance leases $14.5bn + operating leases $100.3bn. The sum of tags, not reconciled to the balance sheet. | Calculated |
+| Converts | Not checked. | Not extracted |
+| Funding access | Credit facilities and commercial paper capacity not extracted. | Not extracted |
+| Coverage, the hard way | Interest expense Q3 **$1.69bn** (Q3 2025: $0.54bn); nine months $3.81bn (2025: $1.60bn). Operating income nine months $79.4bn, so about 21 times interest cover. Interest is rising about threefold a quarter as the new debt arrives. | Income statement facts |
+| Cash and liquidity | Cash $55.8bn plus marketable securities $58.4bn = **$114.2bn** (Dec 2025: $86.8bn + $36.2bn = $123.0bn). | Balance sheet facts |
+| Cash generation vs spending | Operating cash flow nine months $113.8bn (2025: $85.1bn; trailing twelve months $168.3bn). Purchases of property and equipment **$175.7bn** (2025: $92.3bn). Free cash flow (operating cash flow less that line) about **–$61.8bn** (2025: about –$7.2bn). | Cash flow facts |
+| Equity | $613.6bn (Dec 2025: $411.1bn, up $202.5bn). I have not checked why; part may be gains on its investments (inference). | Balance sheet facts |
+| Off balance sheet | Unconditional purchase obligations are tagged but the amounts were not extracted. | Not extracted |
+
+## Reading it
+
+The balance sheet is not stressed: interest cover is about 21 times, liquidity is $114bn, and almost all the debt falls due after four years. The change is the story. Capex nearly doubled to $175.7bn in nine months, cash flow no longer covers it, and Amazon has borrowed about $115bn to fill the gap. This is the same structure the repo found at CoreWeave (borrowing to build capacity before the cash flows arrive), at far greater scale and with a far stronger borrower. Whether this is sensible depends on the returns on the spending, which this check does not assess.
+
+See also the [CoreWeave refinancing watch](../../crwv/analysis/2026_11_25_refinancing_watch.md), where the same spending is financed at a much higher cost.
+
+**Still open:** the nature of the equity increase, credit facilities and commercial paper, purchase obligations, buybacks, converts, the delayed-draw loan's status, and the interest rates on the new issues.

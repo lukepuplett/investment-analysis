@@ -1,0 +1,315 @@
+{
+  "ticker": "AMZN",
+  "company": "AMAZON COM INC",
+  "cik": 1018724,
+  "form": "10-Q",
+  "period_end": "2026-09-30",
+  "fiscal_label": "2026_Q3",
+  "accession": "0001018724-26-000040",
+  "filed": "2026-10-30",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+  "taxonomy": "us-gaap",
+  "currency": "USD",
+  "basis": "TTM to 2026-09-30",
+  "ttm_revenue": {
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 797455000000,
+    "unit": "USD",
+    "method": "FY(prior) + YTD(current) - YTD(prior year)",
+    "rows": [
+      {
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "val": 584069000000,
+        "accn": "0001018724-26-000040",
+        "fy": 2026,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2026-10-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "val": 716924000000,
+        "accn": "0001018724-26-000004",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-06",
+        "frame": "CY2025",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      {
+        "start": "2025-01-01",
+        "end": "2025-09-30",
+        "val": 503538000000,
+        "accn": "0001018724-26-000040",
+        "fy": 2026,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2026-10-30",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    ]
+  },
+  "ttm_net_income": {
+    "tag": "NetIncomeLoss",
+    "value": 134779000000,
+    "unit": "USD",
+    "method": "latest fiscal year",
+    "rows": [
+      {
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "val": 134779000000,
+        "accn": "0001018724-26-000040",
+        "fy": 2026,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2026-10-30",
+        "frame": "CY2026",
+        "tag": "NetIncomeLoss"
+      }
+    ]
+  },
+  "cover_shares": {
+    "as_of": "2026-10-21",
+    "basis": "cover page",
+    "by_class": {
+      "(single class)": 10813138306.0
+    },
+    "total": 10813138306.0
+  },
+  "diluted_weighted_shares": {
+    "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+    "value": 10929000000,
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "accn": "0001018724-26-000040"
+  },
+  "cash": {
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "value": 55783000000,
+    "unit": "USD",
+    "filed": "2026-10-30",
+    "accn": "0001018724-26-000040"
+  },
+  "equity": {
+    "tag": "StockholdersEquity",
+    "value": 613601000000,
+    "unit": "USD",
+    "filed": "2026-10-30",
+    "accn": "0001018724-26-000040"
+  },
+  "debt_candidates_review_balance_sheet": [
+    {
+      "concept": "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedGainBeforeTax",
+      "value": 3000000.0
+    },
+    {
+      "concept": "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedLossBeforeTax",
+      "value": 183000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesAfterFiveThroughTenYearsAmortizedCost",
+      "value": 405000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesAfterFiveThroughTenYearsFairValue",
+      "value": 404000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsAmortizedCost",
+      "value": 8437000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsFairValue",
+      "value": 8306000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesAfterTenYearsAmortizedCost",
+      "value": 883000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesAfterTenYearsFairValue",
+      "value": 854000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesSingleMaturityDate",
+      "value": 97741000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesSingleMaturityDateAmortizedCostBasis",
+      "value": 97921000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesWithinOneYearAmortizedCost",
+      "value": 88196000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesWithinOneYearFairValue",
+      "value": 88177000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtSecurities",
+      "value": 146200000000.0
+    },
+    {
+      "concept": "DebtInstrumentCarryingAmount",
+      "value": 173125000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiability",
+      "value": 14495000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiabilityCurrent",
+      "value": 1866000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiabilityNoncurrent",
+      "value": 12629000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiabilityPaymentsDue",
+      "value": 17955000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiabilityPaymentsDueNextTwelveMonths",
+      "value": 1956000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiabilityPaymentsDueYearFour",
+      "value": 1400000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiabilityPaymentsDueYearThree",
+      "value": 1824000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiabilityPaymentsDueYearTwo",
+      "value": 2061000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiabilityPaymentsRemainderOfFiscalYear",
+      "value": 730000000.0
+    },
+    {
+      "concept": "FinanceLeaseLiabilityUndiscountedExcessAmount",
+      "value": 3460000000.0
+    },
+    {
+      "concept": "FinanceLeaseRightOfUseAssetAccumulatedAmortization",
+      "value": 39500000000.0
+    },
+    {
+      "concept": "FinanceLeaseRightOfUseAssetBeforeAccumulatedAmortization",
+      "value": 56400000000.0
+    },
+    {
+      "concept": "FinanceLeaseWeightedAverageDiscountRatePercent",
+      "value": 0.038
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDue",
+      "value": 121492000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths",
+      "value": 15889000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDueYearFour",
+      "value": 12213000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDueYearThree",
+      "value": 13760000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDueYearTwo",
+      "value": 14938000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsRemainderOfFiscalYear",
+      "value": 5320000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityUndiscountedExcessAmount",
+      "value": 21204000000.0
+    },
+    {
+      "concept": "LongTermDebt",
+      "value": 180887000000.0
+    },
+    {
+      "concept": "LongTermDebtCurrent",
+      "value": 6827000000.0
+    },
+    {
+      "concept": "LongTermDebtNoncurrent",
+      "value": 173125000000.0
+    },
+    {
+      "concept": "OperatingLeaseLiability",
+      "value": 100288000000.0
+    },
+    {
+      "concept": "OperatingLeaseLiabilityCurrent",
+      "value": 14093000000.0
+    },
+    {
+      "concept": "OperatingLeaseLiabilityNoncurrent",
+      "value": 86195000000.0
+    },
+    {
+      "concept": "OperatingLeaseRightOfUseAsset",
+      "value": 96910000000.0
+    },
+    {
+      "concept": "OperatingLeaseWeightedAverageDiscountRatePercent",
+      "value": 0.04
+    },
+    {
+      "concept": "PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization",
+      "value": 508862000000.0
+    },
+    {
+      "concept": "ShortTermBorrowings",
+      "value": 380000000.0
+    }
+  ],
+  "notes": [
+    "Debt tags vary by company: confirm debt and lease balances on the balance sheet before computing EV.",
+    "Values from companyfacts are deduplicated by period, latest filing wins (later filings re-round)."
+  ],
+  "snapshot_taken": "2026-12-02T08:41Z",
+  "price": {
+    "price": 262.4800109863281,
+    "date": "2026-12-01",
+    "source": "Yahoo Finance chart API, last regular close (split-adjusted)",
+    "currency": "USD",
+    "splits": []
+  },
+  "split_adjustment": {
+    "splits_found": [],
+    "factor_cover_shares": 1.0,
+    "factor_diluted_shares": 1.0,
+    "note": "Share counts in the filing are as of the cover date / filing date; shares are scaled by splits dated after those so they match the split-adjusted price."
+  },
+  "ratios": {
+    "cover_total": {
+      "shares": 10813138306.0,
+      "market_cap": 2838232661355.5654,
+      "price_to_sales": 3.5591132557392773,
+      "price_to_earnings": 21.05841905159977
+    },
+    "diluted_weighted": {
+      "shares": 10929000000.0,
+      "market_cap": 2868644040069.58,
+      "price_to_sales": 3.5972487978250562,
+      "price_to_earnings": 21.284057902711698
+    }
+  }
+}

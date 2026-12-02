@@ -11,6 +11,22 @@ Amazon.com, Inc. is the world's largest e-commerce and cloud computing company. 
 
 ---
 
+## Refresh, 2 Dec 2026 (Q3 2026 10-Q)
+
+**Held?** Yes (flag only; no position size is recorded in this repo). Source: [quarterly/2026_Q3_10q.htm](quarterly/2026_Q3_10q.htm) with facts and ratio inputs. The analysis documents below are from Jan 2026 and the Sep and Oct deltas; this refresh covers the data layer only. Nothing here is a recommendation.
+
+| | Value |
+|---|---|
+| Price (1 Dec 2026 close) | $262.48 |
+| Market cap | $2.84tn (cover shares) to $2.87tn (diluted) |
+| P/E, P/S (trailing to 30 Sep 2026) | 21.1x to 21.3x, 3.6x on revenue of $797.5bn and net income of $134.8bn |
+| Operating income, nine months | $79.4bn (2025: $55.0bn); Q3 $28.1bn (2025: $17.4bn) |
+| Operating cash flow, nine months | $113.8bn (2025: $85.1bn) |
+| Purchases of property and equipment, nine months | $175.7bn (2025: $92.3bn); free cash flow about –$61.8bn |
+| Long-term debt | **$180.9bn** (Dec 2025: $68.8bn); see the [debt and obligations check](analysis/2026_12_02_debt_and_obligations_check.md) |
+
+---
+
 ## Executive Summary (BLUF - Bottom Line Up Front)
 
 **Amazon is executing exceptionally on AWS (+37% YoY growth in Q2 2026, highest in years) with operating income expanding to $93.7B TTM (+37% YoY). The stock trades at $256.78 (~$2.77T market cap, 3.6x P/S) with a "distorted" trailing P/E of 20.7x due to $70.2B in non-cash Anthropic mark-to-market gains inflating net income — use Operating Income ($93.7B) as the core valuation metric. The critical risk is capital intensity: ~$200B FY2026 CapEx guidance has pushed TTM FCF to $(7.6)B, with debt rising from $52.6B to $128.9B to fund infrastructure. AWS re-acceleration and margin expansion offset FCF concerns for now. Conviction: 8/10. Recommendation: Hold; accumulate on weakness to $230-245.**
