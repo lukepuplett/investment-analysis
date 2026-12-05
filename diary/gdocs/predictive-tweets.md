@@ -406,3 +406,11 @@ This was correct:
 ^ Correct. OpenAI released Atlas on 21 October 2025.
 
 ![Image 88](assets/predictive-tweets/predictive-tweets-img088.png)
+
+**December 2026**
+
+![Luke Puplett @lukepuplett, 5 Dec 2026, replying to @perfiliev: It's not just software though. SaaS is just the most visible thing to collapse. Software reduces to data, permissions and indexers. Almost all other thinking and byte-shuffling activity collapses down. It gets weirder the more you think about it. All that remains is philosophy and sport. Like Ancient Greece.](assets/predictive-tweets/predictive-tweets-img089.png)
+
+> It's not just software though. SaaS is just the most visible thing to collapse. Software reduces to data, permissions and indexers. Almost all other thinking and byte-shuffling activity collapses down. It gets weirder the more you think about it. All that remains is philosophy and sport. Like Ancient Greece.
+
+Added later (5 Dec 2026): markets are also a big thing that remains, alongside philosophy and sport.
