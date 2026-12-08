@@ -13,6 +13,12 @@ Robinhood Markets, Inc. operates a financial-services platform allowing retail i
 
 **Apr 29, 2026 snapshot:** HOOD has pivoted from losses (2022–23) to strong profitability ($1.88B net income TTM, 46% operating margin). Revenue is $4.5B TTM with 15% YoY growth driven by retail deposits, trading, and Gold subscriptions. **The valuation tension:** At **37× forward P/E and 16× sales**, the stock is **50% overvalued vs. base case** ($5.4B FY2027 revenue, ~$49B fair value) but **fairly priced for bull case** (15%+ growth sustained, 25× multiple). Risk is material: high beta (2.5) means sentiment can swing the stock 20–30% on headlines independent of fundamentals. **Key execution bets:** deposits exceed $100B by late 2027 → NII becomes material; Gold subs scale to 5M+ → high-margin recurring revenue; event contracts survive regulatory scrutiny; Trump Accounts generate incremental margin. **See [investment thesis](analysis/2026_04_29_investment_thesis.md) for conviction and monitoring KPIs.**
 
+## News Update - 12/08/2026: Kalshi / prediction markets — 7 Dec SCOTUS briefs
+
+- **26-299 (Flaherty v. KalshiEX):** Kalshi's brief in opposition (7 Dec) says review is premature after new CFTC rules, and asks for denial plus GVR of the Sixth/Ninth Circuit cases.
+- **26-338 (Robinhood Derivatives v. Dreitzer, HOOD's petition):** Nevada's response (7 Dec) reportedly asks the Court to hold it pending the Crypto.com case, 26-344, where Nevada (despite winning below) urges the Court to grant review now.
+- Nothing decided; split stands; adverse ~5–10% trading-revenue framing unchanged. Watch note: [analysis/2026_12_08_kalshi_appellate_watch.md](analysis/2026_12_08_kalshi_appellate_watch.md).
+
 ## News Update - 09/15/2026: Kalshi / prediction markets — Ninth Circuit adverse (sports)
 
 - **28 Aug 2026:** Ninth Circuit ruled sports event contracts are **not** CEA “swaps”; Nevada gaming rules can apply. Relief denied for Kalshi (and related HOOD / Crypto.com injunction requests on that path). Election contracts remanded separately. Opinion: `25-7516`.

@@ -74,6 +74,10 @@ CoreWeave surfaces its value proposition through:
    - Cost optimization tools
    - Usage analytics and reporting
 
+## December 2026: refinancing watch update (8 Dec)
+
+The $4.3B Meta-linked **DDTL 4.5** has **priced at SOFR + 300bp with a 98.75 OID** (about 7% all-in at SOFR 3.91%; 75bp wider than the March DDTL's floating tranche). Alongside, CoreWeave priced a **$3B equity offering** (7M shares + 43M pre-funded warrants at $60, plus 50M detachable warrants at $95; Jane Street buying) and says parent-level funding for its existing backlog through 2027 is covered. The 2032 unsecured notes: 78.77, **15.41% YTW** (7 Dec), better than 16.44% on 24 Nov but still above 15%. Dilution from the equity deal is roughly 9% on the 30 Oct share count. Detail: [analysis/2026_12_08_refinancing_watch.md](analysis/2026_12_08_refinancing_watch.md).
+
 ## November 2026: refinancing watch update (25 Nov)
 
 2032 unsecured notes (9.625%) trade at about 75.5, **16.44% yield** (24 Nov), versus about 15% reported in October and 9.625% at issue; unsecured has not thawed. Management said on 10 Nov it will not issue more parent-level unsecured debt, and is reportedly marketing a $4B+ Meta-contract-backed loan at about 7–7.5% (not yet confirmed or priced). Detail: [analysis/2026_11_25_refinancing_watch.md](analysis/2026_11_25_refinancing_watch.md).

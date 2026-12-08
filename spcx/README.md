@@ -52,4 +52,5 @@ Public since **12 June 2026** (Nasdaq: SPCX). This folder collects filings and m
 | [analysis/2026_11_model_inputs.md](analysis/2026_11_model_inputs.md) | [x] Input register (Nov 2026) |
 | [model/README.md](model/README.md) | [x] Terrestrial scenario model (Nov 2026) |
 | [orbital/README.md](orbital/README.md) | [x] Orbital AI DC physics & cost model (Nov 2026) |
+| [analysis/2026_12_08_tsla_spacex_merger_terminated.md](analysis/2026_12_08_tsla_spacex_merger_terminated.md) | [x] TSLA–SpaceX merger talks terminated (8-K, 7 Dec 2026); prior watch [25 Nov](analysis/2026_11_25_tsla_spacex_merger_watch.md) |
 | Full analysis set per AGENTS.md | [ ] Not started |
