@@ -13,3 +13,6 @@ date,item,region,metric,currency,value,p25,p75,n,price_type,source,notes
 2026-12-01,H100 SXM,US,rent_hourly,USD,4.89,,,,rental_quote,Lambda on-demand 1x,lambda.ai/pricing; 8x HGX H100 4.59/GPU-hr
 2026-12-01,H100 SXM,US,rent_hourly,USD,4.59,,,,rental_quote,Lambda on-demand 8x HGX,lambda.ai/pricing
 2026-12-01,H100 SXM,US,rent_hourly,USD,4.39,,,,rental_quote,Runpod Secure Cloud,runpod.io/pricing (updated 2026-11-26); Community Cloud price not captured
+2026-12-08,H100,US,rent_hourly,USD,4.50,,,,rental_quote,Crusoe on-demand,X thread clip 8 Dec 2026; raised from 3.90 (+15%)
+2026-12-08,H200,US,rent_hourly,USD,5.40,,,,rental_quote,Crusoe on-demand,X thread clip 8 Dec 2026; raised from 4.29 (+26%)
+2026-12-08,B300,US,rent_hourly,USD,9.90,,,,rental_quote,Crusoe on-demand,X thread clip 8 Dec 2026; raised from 8.96 (+10%)
