@@ -39,3 +39,11 @@ What to watch each quarter:
 2. Whether Gemini or AI Mode carries ads or takes commissions on agent purchases, and at what pricing relative to Search.
 3. Free cash flow against the capex guide; TPU external revenue from 2027.
 4. The ANT S-1/A price range, which marks the stake against its $128B carrying value.
+
+## 8 Dec 2026 — AI Overviews / AI Mode and outbound search traffic
+
+- **Bear clip:** company comments (Reddit CEO, HubSpot, ANGI Q3 letter, Rollins CEO, Upwork CEO) say AI Overviews (default from 19 May) and AI Mode send far less organic traffic out; the poster calls the ads model (~65% of operating income, poster's figure, unchecked) "impaired". Counterpoint: ANGI and Upwork are shifting to paid acquisition, which is Google revenue.
+- **First measured data:** Google began showing AI clicks in Search Console (early Dec). Kevin Indig's Growth Memo study: since May, regular clicks down 16.7%, AI clicks up 6.8%; AI recovers about 4% of the lost clicks. Excluding branded pages, AI's share of clicks rises from 10% to 22.5%. Country/device AI splits unreliable so far.
+- **Watch:** paid clicks and cost-per-click in the next 10-Q — outbound organic traffic falling is not the same as Google's ad revenue falling.
+
+Full clips in [diary/2026-12.md](../diary/2026-12.md).
