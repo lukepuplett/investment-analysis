@@ -181,3 +181,8 @@ Prompted by Luke's point (diary, 25 Nov): "At some point the spenders will need 
 **What to watch over the first two public quarters:** ARR growth against commitments falling due, the share of revenue going to compute, the gross margin, and further price cuts.
 
 These are rough scenario figures worked out in conversation, not outputs of `model/ant_model.py`.
+
+## 9 Dec 2026 — Regulatory-capture criticism of Amodei's bill drafting
+
+- Dario Amodei, replying to Massie's "regulatory capture in AI" list (7 Dec), called capture claims about AI regulation "basically nonsensical", then described personally writing alternative architectures for a bill, working with its sponsor, and writing most of Anthropic's amendments letter to the legislature.
+- Arnaud Bertrand and Gergely Orosz framed that as an open admission of regulatory capture; David Sacks reposted Orosz. Watch: political risk to Anthropic's standing with the current US administration, and whether the "safety lab writes the rules" narrative sticks around the IPO. See diary/2026-12.md (9 Dec).
