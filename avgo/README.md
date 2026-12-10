@@ -24,7 +24,7 @@ The risks are correlated, not independent: one funding squeeze at one or two lab
 
 Watch: 10-K guarantee/financing footnotes; receivables by customer; Anthropic IPO progress and funding; secondary-market pricing for leased AI racks; any change in the $50B exposure guide.
 
-*10 Dec 2026:* first sign of step 1 — Nscale reportedly paused an Anthropic data centre in West Virginia over "financing challenges", and Musk said non-investment-grade AI companies have "little hope" of raising debt (diary, 10 Dec; unverified clip).
+*10 Dec 2026:* first sign of step 1 — Nscale reportedly paused an Anthropic data centre in West Virginia over "financing challenges", and Musk said non-investment-grade AI companies have "little hope" of raising debt (confirmed by Nscale's statement; diary, 10 Dec). Note the shape: the squeeze is hitting the neocloud builder, not Anthropic directly, and the fix being sought is a vendor (Nvidia) guarantee, which is the same kind of exposure Broadcom is taking on.
 
 ## BLUF
 
