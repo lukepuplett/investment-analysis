@@ -1,6 +1,6 @@
 # Data Staleness Table
 
-**Last updated: 2026-12-02**
+**Last updated: 2026-12-10**
 
 This table tracks how current each covered company's data is, based on the latest quarterly/period document present in its `quarterly/` or `financials/` directory. Regenerate periodically (suggest monthly, or before any cross-portfolio review) by checking the latest filename/period in each ticker folder against the current date.
 
@@ -14,7 +14,7 @@ Sorted most stale → most current as of the last-updated date above.
 | Ticker | Company | Held? | Latest Period on File | Source Doc | Staleness |
 |--------|---------|-------|------------------------|------------|-----------|
 | **NVDA** | NVIDIA | Yes | FY2027 Q2 (7/26/2026) | `nvda/quarterly/2026_Q2_summary.txt` / `2026_Q2_10q.htm` | ✅ Fresh — first-pass Oct 2026; Q2 rev $96.2B; Q3 guide $108B; next print ~Nov 18, 2026 |
-| **AVGO** | Broadcom | Yes | FY2026 Q3 (8/2/2026) | `avgo/quarterly/2026_Q3_summary.txt` / `2026_Q3_10q.htm` | ✅ Fresh — first-pass Sep 2026; Q3 record revenue/FCF; AI semi $16.7B |
+| **AVGO** | Broadcom | Yes | FY2026 Q4 (11/1/2026) | `avgo/quarterly/2026_Q4_summary.txt` / `2026_12_post_print_delta.md` (8-K 9 Dec; 10-K not yet filed) | ✅ Fresh — light post-print update 10 Dec 2026; Q4 rev $35.4B, AI semi $22.3B; Q1 FY27 guide $38.7B; analysis docs still Sep first pass |
 | **MRNA** | Moderna | No (watchlist / interest) | Q3 2026 (9/30/2026) | `analysis/2026_11_q3_delta_analysis.md`; 8-K 6 Nov | ✅ Fresh — Q3 rev $1.3B (+29%); FY26 growth guide 15–25%; YE cash $8.1–8.3B; INT Ph3 at ESMO |
 | **MU** | Micron | Yes (from 2026-11-24) | FY2026 (9/3/2026) | `mu/quarterly/2026_FY_10k.htm` (+ facts TSV and ratio inputs) | ✅ Fresh — first pass 23 Nov 2026; FY26 rev $133.2B, net income $85.0B, P/E ~9.5; next print FQ1 FY27 (date not checked) |
 | **SNDK** | Sandisk | No (watchlist / interest) | FQ1 FY2027 (10/2/2026) | `sndk/quarterly/2027_Q1_10q.htm`, `2026_FY_10k.htm` (+ facts TSV and ratio inputs) | ✅ Fresh — first pass 23 Nov 2026; FQ1 rev $11.0B, GM 85%, net income $8.1B; 8-for-1 split 20 Nov (share counts scaled); next print FQ2 FY27 (date not checked) |

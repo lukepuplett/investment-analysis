@@ -1,8 +1,12 @@
 # Broadcom Inc. (AVGO)
 
 **Held?** Yes — confirmed held interest **2026-09-18** (Luke).  
-**Last refresh:** 2026-09-28  
+**Last refresh:** 2026-12-10 (light Q4 FY26 post-print update; see `quarterly/2026_12_post_print_delta.md`)  
 **Price context:** ~$353 (25 Sep 2026); ~$1.7T market cap; 52-week ~$290–$495 (market data).
+
+## Post-print update (10 Dec 2026, Q4 FY2026 — 8-K/Ex. 99.1 only)
+
+Q4 revenue **$35.4B** (+97%; guide ~$34.8B), AI semi **$22.3B** (+245%; guide ~$21.7B), non-GAAP EPS **$3.91**, FCF **$13.3B** (38% of revenue, down from 46%). Q1 FY27 guide: revenue **~$38.7B**, AI semi **~$26.0B**, non-GAAP op margin ~66%. Dividend +11% to $0.72; new $20B buyback. Watch: GAAP gross margin 67.7% (Q3 69.1%) and working capital (receivables $19.9B). Thesis intact; call commentary, backlog and consensus not read. Details: `quarterly/2026_12_post_print_delta.md`, `financials/2026_Q4/`. The sections below are the Sep first pass and are not refreshed.
 
 ## BLUF
 
@@ -26,7 +30,7 @@ The stock trades **far below the 2026 peak (~$495)** despite earnings power that
 
 ## Near-term catalysts (6–12 months)
 
-1. **Q4 FY2026 results** (Nov 2026 fiscal year-end) vs **~$34.8B** revenue guide  
+1. ~~Q4 FY2026 results~~ — printed 9 Dec 2026; next: **Q1 FY2027** (quarter ends 31 Jan 2027) vs **~$38.7B** guide  
 2. Hyperscaler capex / custom ASIC deployment commentary (top customers drive >40–55% of revenue — monitor 10-Q risk disclosures)  
 3. VMware Cloud Foundation / subscription renewal cycles and any large deal churn  
 4. China / export-control headlines on networking gear (sector volatility Sep 2026)  
@@ -77,8 +81,13 @@ Cash engine: FCF ~46% of revenue (Q3) → dividend + debt reduction
 - Form 10-Q fiscal Q3 FY2026 (period 2026-08-02): `quarterly/2026_Q3_10q.htm`  
 - XBRL facts export: `quarterly/2026_Q3_10q_facts.json`  
 
+## Sources (Q4 update)
+
+- Q4 FY2026 8-K filed 2026-12-09 (acc. 0001730168-26-000089): `quarterly/2026_Q4_press_release.htm`, `quarterly/2026_Q4_earnings_8k.htm`, `quarterly/2026_Q4_summary.txt`; `financials/2026_Q4/`
+
 ## Analysis status
 
 - [x] First-pass README + financials (Sep 2026)  
 - [x] `analysis/2026_09_*` — thesis, financial, competitive, risk, valuation  
+- [x] Light Q4 FY26 post-print delta (Dec 2026)
 - [ ] Full 7-doc cycle + monitoring file (future quarter)  

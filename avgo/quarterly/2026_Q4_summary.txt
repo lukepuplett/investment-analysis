@@ -1,0 +1,26 @@
+Broadcom Inc. (AVGO) — Q4 / FY2026 summary (fiscal quarter ended 1 Nov 2026)
+Source: SEC Form 8-K filed 9 Dec 2026 (accession 0001730168-26-000089), Exhibit 99.1 press release. Press release only: no call transcript, 10-K or backlog commentary read (unverified/not fetched).
+
+Q4 FY2026 vs Q4 FY2025
+- Revenue $35,442M (+97%) [Q4 guide given 2 Sep: ~$34.8B]
+- Semiconductor solutions $26,534M (75%, +140%); Infrastructure software $8,908M (25%, +28%)
+- AI semiconductor revenue $22.3B (+245% YoY) per CEO quote [Q4 guide ~$21.7B]
+- GAAP op income $19,436M; non-GAAP op income $23,551M (66.4% of revenue; guide ~66%)
+- GAAP diluted EPS $3.22 (vs $1.74); non-GAAP diluted EPS $3.91 (vs $1.95)
+- GAAP net income $15,719M; non-GAAP $19,272M
+- GAAP gross profit $23,985M = 67.7% of revenue (Q3: 69.1%; Q4 FY25: 68.0%)
+- CFO $14,289M; capex $945M; FCF $13,344M (38% of revenue; Q3 was 46%)
+- Cash $28,624M; long-term debt $57,223M; no short-term debt
+- Receivables $19,910M (vs $7,145M at FY25 end); inventory $5,733M (vs $2,270M)
+
+FY2026: revenue $106,531M (+67%); GAAP EPS $9.31; non-GAAP EPS $11.72; FCF $45,281M (+68%)
+
+GUIDANCE Q1 FY2027 (quarter ending 31 Jan 2027)
+- Revenue ~$38.7B (+100% YoY)
+- Non-GAAP operating margin ~66%
+- AI semiconductor revenue ~$26.0B (CEO quote)
+
+CAPITAL RETURN
+- Dividend raised 11% to $0.72/share (payable 31 Dec 2026, record 21 Dec 2026)
+- New buyback authorisation up to $20B through 31 Dec 2027
+- Q4: no repurchases under programme; $1.8B shares withheld for tax on vesting
