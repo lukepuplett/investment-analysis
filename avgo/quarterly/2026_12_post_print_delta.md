@@ -66,3 +66,6 @@ Sources (full transcript, two independent copies that agree): Benzinga https://w
 4. FY28 $230B target was not explicitly reaffirmed.
 
 Caveats: 10-K, consensus and stock reaction still not checked.
+
+## Vendor-financing risk chain (added 10 Dec 2026)
+How the residual value guarantees and direct financing could turn into real losses: lab funding tightens (weak revenue, down round, IPO window shuts) → it returns racks early or defaults on leases → the financier repossesses and sells custom XPUs into a thin secondary market (single-customer silicon, annual generations) → the shortfall below the guaranteed value is claimed from Broadcom → direct loans and leases to the same customer become credit losses and receivables stretch. These are correlated: one funding squeeze hits orders, collections and guarantees together, on exposure growing from $1.5B to ~$50B. Non-default variant: obsolescence before lease end lowers residual values. Terms unknown until the 10-K. Full write-up in `avgo/README.md`.

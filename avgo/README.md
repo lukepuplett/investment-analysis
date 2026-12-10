@@ -1,12 +1,28 @@
 # Broadcom Inc. (AVGO)
 
 **Held?** Yes — confirmed held interest **2026-09-18** (Luke).  
-**Last refresh:** 2026-12-10 (light Q4 FY26 post-print update; see `quarterly/2026_12_post_print_delta.md`)  
+**Last refresh:** 2026-12-10 (Q4 FY26 post-print update incl. earnings call; see `quarterly/2026_12_post_print_delta.md`)  
 **Price context:** ~$353 (25 Sep 2026); ~$1.7T market cap; 52-week ~$290–$495 (market data).
 
-## Post-print update (10 Dec 2026, Q4 FY2026 — 8-K/Ex. 99.1 only)
+## Post-print update (10 Dec 2026, Q4 FY2026 — 8-K/Ex. 99.1 and earnings call)
 
-Q4 revenue **$35.4B** (+97%; guide ~$34.8B), AI semi **$22.3B** (+245%; guide ~$21.7B), non-GAAP EPS **$3.91**, FCF **$13.3B** (38% of revenue, down from 46%). Q1 FY27 guide: revenue **~$38.7B**, AI semi **~$26.0B**, non-GAAP op margin ~66%. Dividend +11% to $0.72; new $20B buyback. Watch: GAAP gross margin 67.7% (Q3 69.1%) and working capital (receivables $19.9B). Thesis intact; call commentary, backlog and consensus not read. Details: `quarterly/2026_12_post_print_delta.md`, `financials/2026_Q4/`. The sections below are the Sep first pass and are not refreshed.
+Q4 revenue **$35.4B** (+97%; guide ~$34.8B), AI semi **$22.3B** (+245%; guide ~$21.7B), non-GAAP EPS **$3.91**, FCF **$13.3B** (38% of revenue, down from 46%). Q1 FY27 guide: revenue **~$38.7B**, AI semi **~$26.0B**, non-GAAP op margin ~66%. Dividend +11% to $0.72; new $20B buyback. Watch: GAAP gross margin 67.7% (Q3 69.1%) and working capital (receivables $19.9B). Thesis intact. Details: `quarterly/2026_12_post_print_delta.md`, `financials/2026_Q4/`. The sections below are the Sep first pass and are not refreshed.
+
+**Earnings call (9 Dec 2026):** FY27 AI revenue guide raised to **$125B** (from $115B); 4 custom-XPU customers in volume in FY27 (3 in FY26), "at least five" XPUs for 4 customers in FY28; demand "continues to exceed our ability to supply". Non-GAAP gross margin 73% falling to ~71% in Q1 on XPU memory content, operating margin held at ~66%. FY28 targets ($230B AI revenue, $30 EPS) **not reaffirmed** ("I'm not answering that question"). **New:** vendor financing to two customers (Anthropic named) and residual value guarantees on leased equipment, exposure **$1.5B** at 1 Nov 2026 rising to **~$50B** by end FY27 (company: contingent, payout "de minimis"). Receivables not discussed; 10-K, consensus and stock reaction not yet checked.
+
+### Vendor-financing risk: how it could trip (added 10 Dec 2026)
+
+Terms are not yet known (lease lengths, guaranteed values, triggers, the second customer); read the 10-K guarantee footnote first. The plausible chain:
+
+1. **A lab's funding tightens** — revenue growth disappoints, a round comes in smaller or lower, or the IPO window shuts (the call tied Anthropic's financing to its IPO).
+2. **It cuts back or misses lease payments** — returns racks early, renegotiates or defaults on equipment a financier leased to it and Broadcom guaranteed.
+3. **The financier repossesses and sells into a thin market** — custom XPUs are built for one customer's software and models, so unlike Nvidia GPUs there is little second-hand demand, and annual chip generations push resale values down further.
+4. **The financier claims the shortfall from Broadcom** — sale price below the guaranteed value; the contingent exposure becomes a real charge.
+5. **Direct loans and leases to the same customer go bad** — credit losses, plus receivables stretching or written down.
+
+The risks are correlated, not independent: one funding squeeze at one or two labs cuts orders, slows collections and triggers guarantees at once, and the exposure scales from $1.5B to ~$50B over FY27. Slower variant with no default: cheaper compute or a better chip makes the racks obsolete before leases end, and residual values fall anyway.
+
+Watch: 10-K guarantee/financing footnotes; receivables by customer; Anthropic IPO progress and funding; secondary-market pricing for leased AI racks; any change in the $50B exposure guide.
 
 ## BLUF
 
@@ -44,6 +60,7 @@ The stock trades **far below the 2026 peak (~$495)** despite earnings power that
 - **VMware integration / renewal** — software growth slower than AI semi; churn or pricing pressure  
 - **Leverage** — still **~$57B** long-term debt; must keep FCF high through cycles  
 - **Multiple compression** — AI trade de-rating can hit AVGO even when guides rise  
+- **Vendor financing / residual value guarantees** (added Dec 2026) — contingent exposure to two customers incl. Anthropic, ~$1.5B rising to ~$50B by end FY27; correlated with lab funding conditions (see post-print update above)  
 
 ## Recommendation summary
 
@@ -84,10 +101,13 @@ Cash engine: FCF ~46% of revenue (Q3) → dividend + debt reduction
 ## Sources (Q4 update)
 
 - Q4 FY2026 8-K filed 2026-12-09 (acc. 0001730168-26-000089): `quarterly/2026_Q4_press_release.htm`, `quarterly/2026_Q4_earnings_8k.htm`, `quarterly/2026_Q4_summary.txt`; `financials/2026_Q4/`
+- Q4 FY2026 earnings call transcript (9 Dec 2026): [Benzinga](https://www.benzinga.com/content/64020567/broadcom-q4-2026-earnings-call-transcript), [StockAnalysis](https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/)
 
 ## Analysis status
 
 - [x] First-pass README + financials (Sep 2026)  
 - [x] `analysis/2026_09_*` — thesis, financial, competitive, risk, valuation  
 - [x] Light Q4 FY26 post-print delta (Dec 2026)
+- [x] Q4 FY26 earnings call read + vendor-financing risk chain (Dec 2026)
+- [ ] FY26 10-K: guarantee/financing footnotes, receivables by customer
 - [ ] Full 7-doc cycle + monitoring file (future quarter)  
