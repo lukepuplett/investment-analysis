@@ -1,6 +1,6 @@
 # AVGO – Q4 FY2026 post-print delta vs first pass (9 Dec 2026)
 
-Light refresh. Source: 8-K / Exhibit 99.1 filed 9 Dec 2026 only. **Not read: earnings call, 10-K, backlog/customer commentary, stock reaction, consensus** — anything on those is unverified and not included.
+Light refresh. Source: 8-K / Exhibit 99.1 filed 9 Dec 2026 only. **Not read: 10-K, stock reaction, consensus** (earnings call read 10 Dec, see below) — anything on those is unverified and not included.
 
 ## Print vs the company's own guide (2 Sep)
 | | Guide | Actual |
@@ -27,3 +27,42 @@ Q1 FY27: revenue ~$38.7B (+100% YoY, +9% QoQ), non-GAAP op margin ~66%, AI semi 
 
 ## Verdict
 No thesis wobble from the numbers: beat-and-raise vs own guide. Margin dilution and working capital are the items to follow. Analysis only; position decisions are Luke's.
+
+## Earnings call (9 Dec 2026)
+Sources (full transcript, two independent copies that agree): Benzinga https://www.benzinga.com/content/64020567/broadcom-q4-2026-earnings-call-transcript and StockAnalysis https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/. Quotes are as transcribed.
+
+**Outlook beyond Q1 FY27**
+- **FY27 AI revenue guidance raised to $125B from $115B** (Hock Tan). Q1 AI ~$26B (+209% YoY). FY28: "we expect this strong momentum to continue in line with what we had provided."
+- XPU pipeline: XPUs in high-volume production were 1 (FY24), 2 (FY25), 3 (FY26); FY27 expected 4 XPUs for 4 frontier-model customers; FY28 "at least five next-generation XPUs to four customers"; working with all five frontier-model builders for '29+. Hock: there are "just five frontier model builders with top-tier, state-of-the-art LLMs… They drive more than 80% of AI workloads". XPU revenue +270% YoY, ~75% of AI revenue; XPU revenue 5x FY24→FY26.
+- Customers: only **Anthropic** named, as one of "only two customers" given vendor financing (residual value guarantees): "one of them, Anthropic, is now IPO helps". No Google/Meta/OpenAI mentions.
+- Demand "continues to exceed our ability to supply". ~40 data-center sites tracked for '28; management assumes "maybe 60%" get deployed, a deliberate "haircut".
+- **FY28 targets not reaffirmed.** Asked twice whether $230B FY28 AI sales / $30 EPS still stands (BofA, TD Cowen): "The momentum is strong… we look good", then "I'm not answering that question… You're really nitpicking."
+
+**Margins**
+- Non-GAAP gross margin Q4 73%; Q1 FY27 guide **~71%**, "reflects the increasing mix of XPUs with their increasing memory content". (GAAP 67.7% in the 8-K is a different basis.)
+- Operating margin ~66% flat (Q4 66.4%, +20bp YoY). Amie (CFO): "We feel good about maintaining operating margin." Hock: rising XPU complexity/ASPs and networking content offset memory dilution: "don't assume the gross margin will be static." No trajectory given beyond Q1.
+
+**Working capital / vendor financing**
+- Receivables: not discussed on the call. Inventory $5.7B, +$1.2B QoQ; days of inventory 57 vs 59.
+- Supply prepayments for wafers and memory in '27-'28, "largely offset by the deposits we're receiving from our customers."
+- **Residual value guarantees** for two customers: exposure **$1.5B at 1 Nov 2026**, "expected to be approximately $50 billion at the end of fiscal 2027". Company says exposure is contingent, with protections ahead of it, and any call would be "de minimis". Also "limited direct loans and leasing arrangements."
+
+**Networking / software**
+- Tomahawk 6 (100T) only switch of its class shipping in volume; Tomahawk 7 (200T) launches late 2027; Jericho for data-center-to-data-center.
+- Ethernet scale-up in the rack still early ("still very much in copper", TU2/TU3): meaningful from mid-to-late 2H '27, "definitely in '28". Switch density rises: 1 switch per 15–20 GPUs/accelerators (scale-out) vs 1 per 5–10 (scale-up).
+- Software $8.9B (+28%), ARR double-digit; Q1 guide $8.6B (+27%). VMware pitched for on-prem enterprise AI; "still early stage."
+
+**Capital return / other**
+- Q1 capex ~$1.4B (semi capacity). FY26 returned $22.7B ($12.4B dividends, $10.3B buybacks), paid down $8.3B debt.
+- Dividend +11% to $0.72 ($2.88 FY27); $20B buyback through end FY27; ~$34B total FY27 return. Asked why the dividend rose less than cash flow (old ~50% of trailing FCF framing), CFO said the rest goes via buybacks; Hock: "maybe not 100%, but over 50%."
+- No mention of China/export controls, leadership change, or customer concentration of receivables on the call.
+
+**Q&A tone:** analysts pressed on FY28 durability/confirmation, gross-margin dilution vs operating margin, vendor financing and site/financing risk, and dividend policy. Management was confident on FY27 and deflected on FY28 numbers; no hedging on FY27.
+
+**Updated verdict:** Thesis intact, and the call is net positive on demand: FY27 AI guide +$10B to $125B, a fourth XPU customer in volume. Changes to watch items:
+1. Gross-margin dilution: explained (XPU/memory mix); operating margin held at ~66%. Downgraded to minor.
+2. Working capital: receivables still unexplained (not raised on the call); leave for the 10-K.
+3. **New watch item:** contingent residual-value-guarantee exposure rising from $1.5B to ~$50B by end FY27, tied to two customers including Anthropic.
+4. FY28 $230B target was not explicitly reaffirmed.
+
+Caveats: 10-K, consensus and stock reaction still not checked.
