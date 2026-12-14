@@ -119,6 +119,22 @@ Early in a build-out, suppliers of the bottleneck input (picks and shovels) capt
 
 Being right on layers 1 and 2 only pays if the price doesn't already assume it. For each holding I should write down what the current price implies about growth, margins and duration, and ask whether I believe it. Benjamin Graham's **margin of safety** is the gap between my estimate of value and the price; the more uncertain layer 2 is, the wider it must be. The mechanics (scenario models, sensitivity tables) are in the investment-analysis repository's AGENTS.md; this framework decides what questions they should answer.
 
+### Expectations, not events
+
+Prices move on the gap between what happens and what was already expected, not on whether the news is good or bad. A company can grow earnings 35% and fall because 50% was priced in; markets bottom while the data is still at its worst. Before reacting to a headline, ask how much of it the price already reflects. A correct thesis and a profitable one are different things.
+
+### Scenarios and expected value
+
+Write a bull, base and bear case with rough probabilities and prices, and work out the probability-weighted return. The same thesis gets worse as the price rises: if nothing about the scenarios changes but the price climbs from 100 to 140, a +21% expected return can turn negative. Moving to neutral without any change in fundamentals is consistent, not fickle, and doing nothing is a valid position.
+
+### Payoff asymmetry and sizing
+
+Hit rate matters less than the size of wins against losses. Being right 40% of the time with wins three times the size of losses beats being right 80% of the time with losses five times the size of wins. Losses compound against me: a 20% loss needs 25% to recover, 50% needs 100%, and 90% needs 900%. Size every position for the chance that the thesis is wrong, however strong the conviction.
+
+### When the price moves: what has actually changed?
+
+In a sharp move, the question is whether the business's earning power, its advantage or the macro backdrop has changed, or only the mood. Volatility calls for more analysis, not less. If the thesis is intact, a lower price may be a better setup; if the facts have changed, the view should change with them, at no emotional cost. Know the opposing case as well as my own.
+
 ## Inversion: how this goes wrong
 
 Munger's advice is to invert: work out how to fail, then avoid it. The likely failure modes here are:
@@ -153,6 +169,10 @@ Run this on any holding or watchlist name.
 **Layer 3: Price**
 - [ ] In one sentence, what does today's price assume?
 - [ ] What is my margin of safety, and is it large enough given my uncertainty on layer 2?
+- [ ] What does the market already expect, and where could reality differ from it?
+- [ ] What are my bull, base and bear cases, and what is the probability-weighted return at today's price?
+- [ ] How much do I lose if I'm wrong, and is the position sized for that?
+- [ ] After a big move: what has actually changed, the business or the mood?
 
 **Inversion**
 - [ ] What would make me wrong, and what would I see first?
