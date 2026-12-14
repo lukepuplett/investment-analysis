@@ -47,3 +47,6 @@ What to watch each quarter:
 - **Watch:** paid clicks and cost-per-click in the next 10-Q — outbound organic traffic falling is not the same as Google's ad revenue falling.
 
 Full clips in [diary/2026-12.md](../diary/2026-12.md).
+
+### 14 Dec 2026 — Free consumer Gemini agent launches
+Google began rolling out the new Gemini agent free on every tier (US, Canada, Australia, South Korea first; more countries early 2027): one continuous agent conversation across devices, proactive briefings from Gmail/Calendar, and background web tasks run in isolated VMs on Google Cloud's Agent Compute Engine. Workspace business version (Gemini agent plus "minis", Gemini 4 Neon) launched 9 Dec. Sources: Google blog, Ars Technica, CNBC (which frames it against Muse and Dots). Thesis angle: this is the distribution moat in action, with Gmail, Calendar, Drive and saved logins already under one roof and no setup needed, and the agent work also consumes Google's own cloud compute. See diary/2026-12.md (14 Dec).
