@@ -13,6 +13,10 @@ Robinhood Markets, Inc. operates a financial-services platform allowing retail i
 
 **Apr 29, 2026 snapshot:** HOOD has pivoted from losses (2022–23) to strong profitability ($1.88B net income TTM, 46% operating margin). Revenue is $4.5B TTM with 15% YoY growth driven by retail deposits, trading, and Gold subscriptions. **The valuation tension:** At **37× forward P/E and 16× sales**, the stock is **50% overvalued vs. base case** ($5.4B FY2027 revenue, ~$49B fair value) but **fairly priced for bull case** (15%+ growth sustained, 25× multiple). Risk is material: high beta (2.5) means sentiment can swing the stock 20–30% on headlines independent of fundamentals. **Key execution bets:** deposits exceed $100B by late 2027 → NII becomes material; Gold subs scale to 5M+ → high-margin recurring revenue; event contracts survive regulatory scrutiny; Trump Accounts generate incremental margin. **See [investment thesis](analysis/2026_04_29_investment_thesis.md) for conviction and monitoring KPIs.**
 
+## News Update - 12/15/2026: Kalshi final December check
+
+- Ninth Circuit refused Kalshi's stay of mandate (14 Dec; secondary source). No cert action yet in 26-299, 26-338, 26-344; earliest conference reported 8 Jan 2027. November event contracts 6.5B (+117% y/y). The 5-10% adverse framing is too low as a sizing anchor now that event contracts are about 20% of transaction revenue. Series ends; further watch by trigger only. Note: [analysis/2026_12_15_kalshi_appellate_watch.md](analysis/2026_12_15_kalshi_appellate_watch.md)
+
 ## News Update - 12/15/2026: FY2026 renew-or-exit reassessment
 
 - **Recommendation: RENEW the hold into 2027, without upgrading conviction or adding.** The TODO.md year-end scoring sheet scores 5 of 6 (margin is the miss: 44.0% for 9M 2026).
