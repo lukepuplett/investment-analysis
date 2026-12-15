@@ -1,6 +1,6 @@
 # Data Staleness Table
 
-**Last updated: 2026-12-10**
+**Last updated: 2026-12-15**
 
 This table tracks how current each covered company's data is, based on the latest quarterly/period document present in its `quarterly/` or `financials/` directory. Regenerate periodically (suggest monthly, or before any cross-portfolio review) by checking the latest filename/period in each ticker folder against the current date.
 
@@ -43,7 +43,7 @@ Sorted most stale → most current as of the last-updated date above.
 | **DDOG** | Datadog | Yes | Q3 2026 (9/30/2026) | `ddog/analysis/2026_11_delta_analysis.md` (8-K Ex 99.1; 10-Q filed 4 Nov, not yet reconciled) | ✅ Fresh — Q3 printed 4 Nov 2026; rev $1.197B (+35%), non-GAAP EPS $0.81; Q4 guide ~flat seq → −14% tape |
 | **ENR.DE** | Siemens Energy | Yes | FY2026 Q4 (9/30/2026) | `quarterly/2026_Q4_earnings_release.txt`; `analysis/2026_11_delta_analysis.md` | ✅ Fresh — FY26 printed 11 Nov 2026 (preliminary; Annual Report due ~early Dec); rev €44.2bn (+15.5% comp.), margin before SI 12.4%, FCF pre tax €8.8bn, backlog €164bn; FY27 guide 14–16% / 14–16%; README and May thesis still dated May |
 | **GRRR** | Gorilla Technology | — | 2026 Q1 | `2026_Q1_earnings_call.txt` | Recent |
-| **HOOD** | Robinhood | Yes | Q3 2026 (9/30/2026) | `hood/2026_10_27_q3_2026_results.md` | ✅ Fresh — Q3 note already filed (SHA 0d4cb79 cluster); next LASE-related watch is separate |
+| **HOOD** | Robinhood | Yes | Q3 2026 (9/30/2026) + Nov 2026 operating data | `hood/analysis/2026_12_15_fy2026_reassessment.md` | ✅ Fresh: FY2026 renew-or-exit reassessment 2026-12-15 (RENEW, no upgrade) |
 | **IBM** | IBM | — | 2026 Q1 | `2026_Q1_earnings_call.txt` | Recent |
 | **PLAB** | Photronics | — | FY2026 Q1 | `2026_Q1_earnings_call_transcript.txt` | Recent |
 | **RKLB** | Rocket Lab | Yes | Q3 2026 (9/30/2026) | `analysis/2026_11_q3_delta_analysis.md`; 8-K 9 Nov | ✅ Fresh — Q3 rev $267.8M (+73%); backlog $3.57B; Q4 guide $270–290M; Neutron NET 2027 |
@@ -58,10 +58,11 @@ Sorted most stale → most current as of the last-updated date above.
 | **TSLA** | Tesla | Yes | Q3 2026 (ended 9/30/26) | `tsla/analysis/2026_10_delta_analysis.md` (8-K deck + 10-Q filed 2026-10-22) / `financials/2026_06/` | Fresh (Q3 financials folder not yet pulled) |
 | **CSCO** | Cisco | Yes | FY2027 Q1 (10/24/2026) | `analysis/2026_11_q1_fy27_delta_analysis.md`; `quarterly/2027_Q1_figures.md` | ✅ Fresh — Q1 rev $18.5B (+24%); FY27 guide raised to $74.8–75.8B; AI $9B hyperscaler |
 | **GTLB** | GitLab | Yes | FY2026 Q4 (~Jan 2026 FYE) | `2026_Q4_earnings_call.txt` | Fresh |
-| **SMCI** | Super Micro Computer | Yes | FY2027 / Q1 (to 30 Sep 2026) | 8-K Ex. 99.1 (3 Nov, prelim); `analysis/2026_11_04_Q1FY27_delta.md` | ✅ Fresh — Q1 FY27 delta 2026-11-04 (10-Q not yet reconciled) |
+| **SMCI** | Super Micro Computer | Yes | FY2027 / Q1 (to 30 Sep 2026) | 10-Q (6 Nov) reconciled; `analysis/2026_12_15_thesis_revalidation.md` | ✅ Fresh: thesis revalidation 2026-12-15 (WEAKENED; 10-Q confirms 44% customer) |
 
 ## Notes
 
+- **2026-12-15 (morning UK):** Coord #10 done. **HOOD** FY2026 reassessment: RENEW the hold into 2027 without upgrading conviction (scoring sheet 5/6; price $66.95, about 3% above the TODO.md technical stop). **SMCI** revalidation: thesis WEAKENED; Q1 FY27 10-Q confirms one customer at 44.0% of sales and 49.0%/16.8% of receivables, about 0.8 pts of GM was tariff refunds, authorised-share increase to 1.75bn proposed for 4 Feb 2027.
 - **2026-11-23:** Post-print delta notes filed for KLIC (FQ4 FY26, 18 Nov), MRNA (Q3, 6 Nov), LASE (Q3 10-Q, 12 Nov), RKLB (Q3, 9 Nov), AMAT (FQ4 FY26, 12 Nov), CSCO (FQ1 FY27, 12 Nov) and SPCE (Q3, 12 Nov), all as `analysis/2026_11_*_delta_analysis.md`. Light notes from 8-K/10-Q/press release; no call transcripts reviewed.
 - **2026-11-11 (evening UK):** **ENR.DE** FY2026 / Q4 FY26 printed 11 Nov 07:00 CET. Official pack filed in `enr.de/quarterly/2026_Q4_*` (earnings release, analyst presentation, company-compiled consensus, 30 Sep pre-close transcript) plus the Q1–Q3 FY26 earnings releases the repo was missing. Notes: `enr.de/analysis/2026_11_q4_fy26_results_summary.md`, `enr.de/analysis/2026_11_delta_analysis.md`. Record year; FY27 net income guide (~€5bn) below the pre-results consensus (€5.53bn); Q4 firm Gas orders only ~2 GW. No analyst-call transcript on IR yet; Annual Report 2026 not yet out. README and the `2026_05_*` thesis/valuation carry pointer banners only, and a rewrite is recommended.
 - **2026-11-06:** **PH** FY27 Q1 and **NET** Q3 printed **5 Nov 2026** (8-Ks: PH accession 0000076334-26-000170 Ex 99.1; NET 0001477333-26-000060 Ex 99.1). Delta notes: `ph/analysis/2026_11_delta_analysis.md`, `cloudflare/analysis/2026_11_delta_analysis.md`. Form 10-Qs filed same day (**0000076334-26-000172**, **0001477333-26-000061**) — **not reconciled** in those notes. **MRNA** Q3 print watch unchanged (~6 Nov). **LASE** still 12 Nov BMO.

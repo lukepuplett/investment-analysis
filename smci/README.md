@@ -8,6 +8,10 @@
 
 ---
 
+## Latest: thesis revalidation, 15 Dec 2026
+
+**Verdict: thesis WEAKENED, not invalidated.** The Q1 FY27 10-Q confirms one customer at 44.0% of net sales and two customers at 49.0% and 16.8% of receivables, so the diversification pillar is broken and the 25 Sep trim trigger (a) is formally met (Luke's call). About 0.8 points of the 12.7% gross margin was IEEPA tariff refunds; $2.3B of Q1 revenue was pull-in; enterprise and channel fell 12% q/q. The 14 Dec preliminary proxy seeks to raise authorised shares from 1.0bn to 1.75bn. Price $21.20 (14 Dec); probability-weighted 12-month value about $22 (+5%) with a fat left tail. New moat scorecard: 2.4/5 (narrow). The June BLUF below is superseded where it conflicts. Full note: [analysis/2026_12_15_thesis_revalidation.md](analysis/2026_12_15_thesis_revalidation.md)
+
 ## Executive Summary (BLUF - Bottom Line Up Front)
 
 **Overall Investment Thesis:**  
@@ -47,6 +51,9 @@ Supermicro is a **HIGH-GROWTH, MODERATE-MOAT AI infrastructure leader** position
 - [x] Risk Assessment (2026_06_risk_assessment.md)
 - [x] Investment Thesis (2026_06_investment_thesis.md)
 - [x] Valuation Analysis (2026_06_valuation_analysis.md)
+- [x] Risk audit, 25 Sep 2026 (analysis/2026_09_25_risk_audit.md)
+- [x] Q1 FY27 delta, 4 Nov 2026 (analysis/2026_11_04_Q1FY27_delta.md)
+- [x] Thesis revalidation and 10-Q reconciliation, 15 Dec 2026 (analysis/2026_12_15_thesis_revalidation.md)
 
 ---
 

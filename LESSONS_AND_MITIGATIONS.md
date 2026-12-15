@@ -15,6 +15,7 @@ The expensive mistakes happen when the demand or bottleneck call is right and th
 - **A low multiple at record margins is not the same as cheap.** For a cyclical business, trailing earnings at a peak make the P/E look low exactly when they are least likely to last. Micron (about 9.5x on FY2026) and SanDisk (about 6x) both show cost of goods far below the revenue jump, which means the gain is price, not volume. Ask how much of the margin is price, and what the multiple looks like at mid-cycle earnings.
 - **Credit can reprice the equity before the income statement does.** Bond yields, new-issue pricing, lease-adjusted leverage and dilution programmes often move first.
 - **"We would be cash-flow positive if we stopped expanding" is a warning, not a comfort, when the outlook requires them to keep expanding.** Continuous access to markets is then a load-bearing assumption, not a footnote.
+- **Read the cost-of-sales and concentration notes in the 10-Q before crediting a margin to mix or calling concentration confirmed.** The 4 Nov 2026 SMCI delta, written from the 8-K, put the whole 12.7% gross margin down to mix; the 10-Q showed $157.6M of IEEPA tariff refunds in cost of sales (about 0.8 points), and receivables concentration (49.0% from one customer) that was worse than revenue concentration (44.0%). One-off recoveries, pull-ins and receivables concentration only show up in the filing, so a post-print note from a press release should say which of these it has not yet checked.
 
 ## Mitigations
 

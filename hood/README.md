@@ -13,6 +13,14 @@ Robinhood Markets, Inc. operates a financial-services platform allowing retail i
 
 **Apr 29, 2026 snapshot:** HOOD has pivoted from losses (2022–23) to strong profitability ($1.88B net income TTM, 46% operating margin). Revenue is $4.5B TTM with 15% YoY growth driven by retail deposits, trading, and Gold subscriptions. **The valuation tension:** At **37× forward P/E and 16× sales**, the stock is **50% overvalued vs. base case** ($5.4B FY2027 revenue, ~$49B fair value) but **fairly priced for bull case** (15%+ growth sustained, 25× multiple). Risk is material: high beta (2.5) means sentiment can swing the stock 20–30% on headlines independent of fundamentals. **Key execution bets:** deposits exceed $100B by late 2027 → NII becomes material; Gold subs scale to 5M+ → high-margin recurring revenue; event contracts survive regulatory scrutiny; Trump Accounts generate incremental margin. **See [investment thesis](analysis/2026_04_29_investment_thesis.md) for conviction and monitoring KPIs.**
 
+## News Update - 12/15/2026: FY2026 renew-or-exit reassessment
+
+- **Recommendation: RENEW the hold into 2027, without upgrading conviction or adding.** The TODO.md year-end scoring sheet scores 5 of 6 (margin is the miss: 44.0% for 9M 2026).
+- Deposits $82.4B LTM (25% growth), Gold 5.18M, November equities +73% and options +40% y/y; crypto -48%. Trailing net income $1.98B is near the April FY2027 base case ($2.16B).
+- Price $66.95 (14 Dec), down 46% from the September high; about 31x trailing EPS. Probability-weighted 12-month value about $70 (+5%). The TODO.md technical stop ($65, two closes) is about 3% away.
+- Moat scorecard refreshed: 3.65/5 (from 3.85), on prediction-markets legal risk. Event contracts are now 20% of transaction revenue.
+- Full note: [analysis/2026_12_15_fy2026_reassessment.md](analysis/2026_12_15_fy2026_reassessment.md)
+
 ## News Update - 12/08/2026: Kalshi / prediction markets — 7 Dec SCOTUS briefs
 
 - **26-299 (Flaherty v. KalshiEX):** Kalshi's brief in opposition (7 Dec) says review is premature after new CFTC rules, and asks for denial plus GVR of the Sixth/Ninth Circuit cases.
@@ -41,6 +49,8 @@ Robinhood Markets, Inc. operates a financial-services platform allowing retail i
 Analysis Status: [x] Full pass (**2026-04-29** with remedial revisions); [x] Q2 2026 10-Q financials pulled (**2026-07-30**), analysis docs not yet refreshed — treat April 29 valuation conclusions as stale pending a full re-run.
 
 ### Analysis Documents
+
+- [x] [FY2026 renew-or-exit reassessment (15 Dec 2026)](analysis/2026_12_15_fy2026_reassessment.md)
 - [x] [**Conviction Summary** (1-page executive memo)](analysis/2026_04_29_conviction_summary.md) — **START HERE**
 - [x] [Investment Thesis](analysis/2026_04_29_investment_thesis.md) — Bull/Base/Bear scenarios with probabilities
 - [x] [Valuation Analysis](analysis/2026_04_29_valuation_analysis.md) — Fair-value bridge and peer comps
