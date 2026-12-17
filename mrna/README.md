@@ -10,6 +10,8 @@
 
 **Notes (2026-11-23):** [Profitability and intismeran timing](analysis/2026_11_23_profitability_and_intismeran_timing.md): Q3 was a one-quarter profit, BLA targeted end-2026, approval H2 2027 at the earliest, existing products alone unlikely to sustain profit. Also: [debt and obligations check](analysis/2026_11_23_debt_and_obligations_check.md) and a [toy projection of income, free cash flow and balance sheet to 2030](model/README.md) (none of its three scenarios reaches the 2028 cash break-even target).
 
+**Update (2026-12-17):** [INTerpath-005 Phase 2 bladder cancer interim readout](analysis/2026_12_17_interpath_005_bladder_readout.md). Merck and Moderna said the Phase 2 INTerpath-005 trial (intismeran + KEYTRUDA vs placebo + KEYTRUDA, 210 patients, resected high-risk muscle-invasive urothelial cancer) met its pre-specified interim efficacy threshold for disease-free survival. The interim was administrative, without formal statistical testing, and no effect size was disclosed; the trial continues to its final analysis, where DFS will be formally tested. First encouraging intismeran result outside melanoma. MRNA peaked at $308.01 in premarket (+39.5% vs the $220.83 close on 16 Dec) and was ~$276 (+25%) at 12:48 UK time. Does not change the melanoma BLA/approval timeline or the 2028+ oncology revenue timing. ([Press release](https://news.modernatx.com/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with))
+
 ## BLUF
 
 **WATCH / selective ACCUMULATE on pullbacks — do not chase the post–Phase 3 spike blind.**
