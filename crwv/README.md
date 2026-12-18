@@ -74,6 +74,10 @@ CoreWeave surfaces its value proposition through:
    - Cost optimization tools
    - Usage analytics and reporting
 
+## December 2026: DDTL 4.5 closed (18 Dec)
+
+CoreWeave **closed the $4.3B DDTL 4.5** on 14 Dec, with a company-stated implied yield of 7.4% (SOFR + 300bp, including OID), rated A- / Baa1 / A (low). The 8-K shows the borrower is the SPV CoreWeave Financing DDTL IV-V, LLC, maturity 11 Dec 2032, draws until 30 Sep 2027, and the parent guarantees only on a limited recourse basis for specified "bad acts"; DSCR covenant 1.15x. The 2032 unsecured notes: 78.75, **15.44% YTW** (17 Dec TRACE), flat versus 15.41% on 7 Dec and still above 15%. Detail: [analysis/2026_12_18_refinancing_watch.md](analysis/2026_12_18_refinancing_watch.md).
+
 ## December 2026: refinancing watch update (8 Dec)
 
 The $4.3B Meta-linked **DDTL 4.5** has **priced at SOFR + 300bp with a 98.75 OID** (about 7% all-in at SOFR 3.91%; 75bp wider than the March DDTL's floating tranche). Alongside, CoreWeave priced a **$3B equity offering** (7M shares + 43M pre-funded warrants at $60, plus 50M detachable warrants at $95; Jane Street buying) and says parent-level funding for its existing backlog through 2027 is covered. The 2032 unsecured notes: 78.77, **15.41% YTW** (7 Dec), better than 16.44% on 24 Nov but still above 15%. Dilution from the equity deal is roughly 9% on the 30 Oct share count. Detail: [analysis/2026_12_08_refinancing_watch.md](analysis/2026_12_08_refinancing_watch.md).
