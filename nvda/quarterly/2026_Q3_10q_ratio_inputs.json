@@ -1,0 +1,261 @@
+{
+  "ticker": "NVDA",
+  "company": "NVIDIA CORP",
+  "cik": 1045810,
+  "form": "10-Q",
+  "period_end": "2026-10-25",
+  "fiscal_label": "2027_Q3",
+  "accession": "0001045810-26-000101",
+  "filed": "2026-12-09",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+  "taxonomy": "us-gaap",
+  "currency": "USD",
+  "basis": "TTM to 2026-10-25",
+  "ttm_revenue": {
+    "tag": "Revenues",
+    "value": 361808000000,
+    "unit": "USD",
+    "method": "FY(prior) + YTD(current) - YTD(prior year)",
+    "rows": [
+      {
+        "start": "2026-01-26",
+        "end": "2026-10-25",
+        "val": 293681000000,
+        "accn": "0001045810-26-000101",
+        "fy": 2027,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2026-12-09",
+        "tag": "Revenues"
+      },
+      {
+        "start": "2025-01-27",
+        "end": "2026-01-25",
+        "val": 215938000000,
+        "accn": "0001045810-26-000021",
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-25",
+        "frame": "CY2025",
+        "tag": "Revenues"
+      },
+      {
+        "start": "2025-01-27",
+        "end": "2025-10-26",
+        "val": 147811000000,
+        "accn": "0001045810-26-000101",
+        "fy": 2027,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2026-12-09",
+        "tag": "Revenues"
+      }
+    ]
+  },
+  "ttm_net_income": {
+    "tag": "NetIncomeLoss",
+    "value": 226257000000,
+    "unit": "USD",
+    "method": "FY(prior) + YTD(current) - YTD(prior year)",
+    "rows": [
+      {
+        "start": "2026-01-26",
+        "end": "2026-10-25",
+        "val": 183297000000,
+        "accn": "0001045810-26-000101",
+        "fy": 2027,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2026-12-09",
+        "tag": "NetIncomeLoss"
+      },
+      {
+        "start": "2025-01-27",
+        "end": "2026-01-25",
+        "val": 120067000000,
+        "accn": "0001045810-26-000036",
+        "fy": null,
+        "fp": null,
+        "form": "DEF 14A",
+        "filed": "2026-05-12",
+        "frame": "CY2025",
+        "tag": "NetIncomeLoss"
+      },
+      {
+        "start": "2025-01-27",
+        "end": "2025-10-26",
+        "val": 77107000000,
+        "accn": "0001045810-26-000101",
+        "fy": 2027,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2026-12-09",
+        "tag": "NetIncomeLoss"
+      }
+    ]
+  },
+  "cover_shares": {
+    "as_of": "2026-12-07",
+    "basis": "cover page",
+    "by_class": {
+      "(single class)": 24000000000.0
+    },
+    "total": 24000000000.0
+  },
+  "diluted_weighted_shares": {
+    "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+    "value": 24186000000,
+    "start": "2026-07-27",
+    "end": "2026-10-25",
+    "accn": "0001045810-26-000101"
+  },
+  "cash": {
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "value": 29089000000,
+    "unit": "USD",
+    "filed": "2026-12-09",
+    "accn": "0001045810-26-000101"
+  },
+  "equity": {
+    "tag": "StockholdersEquity",
+    "value": 266666000000,
+    "unit": "USD",
+    "filed": "2026-12-09",
+    "accn": "0001045810-26-000101"
+  },
+  "debt_candidates_review_balance_sheet": [
+    {
+      "concept": "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedGainBeforeTax",
+      "value": 3000000.0
+    },
+    {
+      "concept": "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedLossBeforeTax",
+      "value": 73000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsFairValue",
+      "value": 4500000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtMaturitiesWithinOneYearFairValue",
+      "value": 31700000000.0
+    },
+    {
+      "concept": "AvailableForSaleSecuritiesDebtSecurities",
+      "value": 36200000000.0
+    },
+    {
+      "concept": "DebtCurrent",
+      "value": 0.0
+    },
+    {
+      "concept": "DebtInstrumentUnamortizedDiscountPremiumAndDebtIssuanceCostsNet",
+      "value": 129000000.0
+    },
+    {
+      "concept": "DebtSecuritiesAvailableForSaleContinuousUnrealizedLossPositionLessThan12Months",
+      "value": 17600000000.0
+    },
+    {
+      "concept": "DebtSecuritiesCurrent",
+      "value": 24423000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDue",
+      "value": 8433000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths",
+      "value": 810000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDueYearFour",
+      "value": 685000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDueYearThree",
+      "value": 750000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsDueYearTwo",
+      "value": 810000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityPaymentsRemainderOfFiscalYear",
+      "value": 213000000.0
+    },
+    {
+      "concept": "LesseeOperatingLeaseLiabilityUndiscountedExcessAmount",
+      "value": 2091000000.0
+    },
+    {
+      "concept": "LongTermDebt",
+      "value": 32371000000.0
+    },
+    {
+      "concept": "LongTermDebtCurrent",
+      "value": 0.0
+    },
+    {
+      "concept": "LongTermDebtFairValue",
+      "value": 29400000000.0
+    },
+    {
+      "concept": "LongTermDebtNoncurrent",
+      "value": 32371000000.0
+    },
+    {
+      "concept": "OperatingLeaseLiability",
+      "value": 6342000000.0
+    },
+    {
+      "concept": "OperatingLeaseLiabilityCurrent",
+      "value": 565000000.0
+    },
+    {
+      "concept": "OperatingLeaseLiabilityNoncurrent",
+      "value": 5777000000.0
+    },
+    {
+      "concept": "OperatingLeaseRightOfUseAsset",
+      "value": 6383000000.0
+    },
+    {
+      "concept": "OperatingLeaseWeightedAverageDiscountRatePercent",
+      "value": 0.0484
+    }
+  ],
+  "notes": [
+    "Debt tags vary by company: confirm debt and lease balances on the balance sheet before computing EV.",
+    "Values from companyfacts are deduplicated by period, latest filing wins (later filings re-round)."
+  ],
+  "snapshot_taken": "2026-12-22T16:34Z",
+  "price": {
+    "price": 135.2550048828125,
+    "date": "2026-12-22",
+    "source": "Yahoo Finance chart API, last regular close (split-adjusted)",
+    "currency": "USD",
+    "splits": []
+  },
+  "split_adjustment": {
+    "splits_found": [],
+    "factor_cover_shares": 1.0,
+    "factor_diluted_shares": 1.0,
+    "note": "Share counts in the filing are as of the cover date / filing date; shares are scaled by splits dated after those so they match the split-adjusted price."
+  },
+  "ratios": {
+    "cover_total": {
+      "shares": 24000000000.0,
+      "market_cap": 3246120117187.5,
+      "price_to_sales": 8.971941242834598,
+      "price_to_earnings": 14.347048344084381
+    },
+    "diluted_weighted": {
+      "shares": 24186000000.0,
+      "market_cap": 3271277548095.703,
+      "price_to_sales": 9.041473787466565,
+      "price_to_earnings": 14.458237968751035
+    }
+  }
+}
