@@ -74,6 +74,10 @@ CoreWeave surfaces its value proposition through:
    - Cost optimization tools
    - Usage analytics and reporting
 
+## December 2026: Nvidia's rental model (22 Dec) — revisit after next results
+
+Nvidia's CEO said on 10 Dec that, for "regional cloud providers", Nvidia will keep ownership of Vera Rubin systems for their useful life and offer them only on that basis. Whether CoreWeave counts as "regional" is unknown, and existing deployments are probably unaffected; new Vera Rubin orders are where it could bite. Capex ran about 5.0x D&A in Q3. The README's description of an "Nvidia backstop" is unverified. See [analysis/2026_12_22_nvidia_rental_model_watch.md](analysis/2026_12_22_nvidia_rental_model_watch.md) and the cross-company checklist [../notes/2026_12_nvidia_rental_model_revisit.md](../notes/2026_12_nvidia_rental_model_revisit.md).
+
 ## December 2026: DDTL 4.5 closed (18 Dec)
 
 CoreWeave **closed the $4.3B DDTL 4.5** on 14 Dec, with a company-stated implied yield of 7.4% (SOFR + 300bp, including OID), rated A- / Baa1 / A (low). The 8-K shows the borrower is the SPV CoreWeave Financing DDTL IV-V, LLC, maturity 11 Dec 2032, draws until 30 Sep 2027, and the parent guarantees only on a limited recourse basis for specified "bad acts"; DSCR covenant 1.15x. The 2032 unsecured notes: 78.75, **15.44% YTW** (17 Dec TRACE), flat versus 15.41% on 7 Dec and still above 15%. Detail: [analysis/2026_12_18_refinancing_watch.md](analysis/2026_12_18_refinancing_watch.md).
