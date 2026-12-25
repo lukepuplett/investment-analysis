@@ -50,3 +50,8 @@ Full clips in [diary/2026-12.md](../diary/2026-12.md).
 
 ### 14 Dec 2026 — Free consumer Gemini agent launches
 Google began rolling out the new Gemini agent free on every tier (US, Canada, Australia, South Korea first; more countries early 2027): one continuous agent conversation across devices, proactive briefings from Gmail/Calendar, and background web tasks run in isolated VMs on Google Cloud's Agent Compute Engine. Workspace business version (Gemini agent plus "minis", Gemini 4 Neon) launched 9 Dec. Sources: Google blog, Ars Technica, CNBC (which frames it against Muse and Dots). Thesis angle: this is the distribution moat in action, with Gmail, Calendar, Drive and saved logins already under one roof and no setup needed, and the agent work also consumes Google's own cloud compute. See diary/2026-12.md (14 Dec).
+
+### 24 Dec 2026 — Dan Ives reiterates Outperform and a $400 target, with 2027 as the year Cloud backlog converts and TPUs become a product
+Per Evan (@StockMKTNewz) on X, 24 Dec 2026 (diary, 25 Dec): Dan Ives reiterated Outperform and a $400 price target on Google. Ives: "In our view 2027 is the year the Cloud backlog converts at scale, TPUs become a business customers buy rather than an advantage Google keeps to itself, and the Search gap narrows as the AI Mode formats mature." This lines up with the watch list above, where TPU external revenue and the agent/AI Mode business model are 2027 items. It is an analyst call relayed by a third party, not a company disclosure.
+
+See diary/2026-12.md (25 Dec).

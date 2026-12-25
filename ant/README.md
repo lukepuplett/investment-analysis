@@ -207,3 +207,10 @@ Per Samuel Marks (@saprmarks) on X, 22 Dec 2026 (diary, 23 Dec): METR released t
 Per Yann LeCun (@ylecun) on X, 21 Dec 2026 (diary, 23 Dec): an open letter to Senators Schumer and Warren defending Nvidia's Hugging Face deal and open models. He says Anthropic lobbies officials to ban open models and that the safety framing is really about control of information. This is LeCun's characterisation.
 
 See diary/2026-12.md (23 Dec).
+
+### 24 Dec 2026 — Record valuation, and patent filings on Claude's biological conjectures
+Per The Kobeissi Letter (@KobeissiLetter) on X, 24 Dec 2026 (diary, 25 Dec): Anthropic stock, $ANT, hit a record $160 a share, which he puts at a $2.1 trillion valuation, larger than SpaceX and the 6th most valuable public company. He says that is +119% since the 25 November bottom. These are Kobeissi's figures, not checked against a filing or exchange print.
+
+Per Choblin (@choblin29) on X, 22 Dec 2026 (diary, 25 Dec): Anthropic has filed patent applications covering 8 of Claude's 270 biological conjectures. Scientists applying for its research grants must accept that Anthropic may independently pursue identical research, and the quoted fine print says "You waive any claim arising from such similarities." This is the poster's account, not a reading of the patent applications or the grant terms.
+
+See diary/2026-12.md (25 Dec).
