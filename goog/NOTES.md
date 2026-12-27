@@ -55,3 +55,6 @@ Google began rolling out the new Gemini agent free on every tier (US, Canada, Au
 Per Evan (@StockMKTNewz) on X, 24 Dec 2026 (diary, 25 Dec): Dan Ives reiterated Outperform and a $400 price target on Google. Ives: "In our view 2027 is the year the Cloud backlog converts at scale, TPUs become a business customers buy rather than an advantage Google keeps to itself, and the Search gap narrows as the AI Mode formats mature." This lines up with the watch list above, where TPU external revenue and the agent/AI Mode business model are 2027 items. It is an analyst call relayed by a third party, not a company disclosure.
 
 See diary/2026-12.md (25 Dec).
+
+### 24 Dec 2026 — Christmas rumors on Gemini 4 Neon 2 and leadership expecting AGI by 2028
+Per Binkg (@dummerspast39) on X, 24 Dec 2026 (diary, 27 Dec), posted as "Rumors I've been hearing": Gemini 4 Neon 2 was meant as a Christmas release and is still due before year end, the same pretrain as Neon with new data, landing around Opus 5.6; Sergey Brin is said to have pushed the old guard out and redirected chips into recursive self-improvement; Google leadership now expects AGI by 2028; a top safety lead is said to have left five days earlier warning of an "AI Chernobyl." None of this is confirmed by Google. Treat it as rumor, not a company disclosure. See diary/2026-12.md (27 Dec).
