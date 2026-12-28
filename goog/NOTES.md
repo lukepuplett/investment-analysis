@@ -58,3 +58,6 @@ See diary/2026-12.md (25 Dec).
 
 ### 24 Dec 2026 — Christmas rumors on Gemini 4 Neon 2 and leadership expecting AGI by 2028
 Per Binkg (@dummerspast39) on X, 24 Dec 2026 (diary, 27 Dec), posted as "Rumors I've been hearing": Gemini 4 Neon 2 was meant as a Christmas release and is still due before year end, the same pretrain as Neon with new data, landing around Opus 5.6; Sergey Brin is said to have pushed the old guard out and redirected chips into recursive self-improvement; Google leadership now expects AGI by 2028; a top safety lead is said to have left five days earlier warning of an "AI Chernobyl." None of this is confirmed by Google. Treat it as rumor, not a company disclosure. See diary/2026-12.md (27 Dec).
+
+### 26 Dec 2026 — Kalshi relays Jensen Huang saying Nvidia plans its own frontier AI models
+Per Kalshi (@Kalshi) on X, 26 Dec 2026 (diary, 28 Dec): Jensen Huang says Nvidia plans to build its own frontier AI models, putting it in direct competition with OpenAI, Anthropic and Google. This is Kalshi's account of a remark, not a Nvidia statement checked here. It cuts against the supplier relationship: Google already designs TPUs partly to avoid paying Nvidia's margin, and a Nvidia frontier model would compete with Gemini as well. See diary/2026-12.md (28 Dec).
