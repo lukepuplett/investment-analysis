@@ -74,6 +74,10 @@ CoreWeave surfaces its value proposition through:
    - Cost optimization tools
    - Usage analytics and reporting
 
+## December 2026: 2032 unsecured yield under 15% (30 Dec)
+
+No new CoreWeave debt deal between 18 and 30 Dec. The 2032 unsecured 9.625% notes last traded at 80.80, **14.82%** (29 Dec TRACE, Kilambi), down from 15.44% on 17 Dec. The yield first printed under 15% on 24 Dec, and not on every print that week; both 29 Dec prints were under 15%. This is the secondary yield on the existing notes, not a new unsecured issue. Detail: [analysis/2026_12_30_refinancing_watch.md](analysis/2026_12_30_refinancing_watch.md).
+
 ## December 2026: Nvidia's rental model (22 Dec) — revisit after next results
 
 Nvidia's CEO said on 10 Dec that, for "regional cloud providers", Nvidia will keep ownership of Vera Rubin systems for their useful life and offer them only on that basis. Whether CoreWeave counts as "regional" is unknown, and existing deployments are probably unaffected; new Vera Rubin orders are where it could bite. Capex ran about 5.0x D&A in Q3. The README's description of an "Nvidia backstop" is unverified. See [analysis/2026_12_22_nvidia_rental_model_watch.md](analysis/2026_12_22_nvidia_rental_model_watch.md) and the cross-company checklist [../notes/2026_12_nvidia_rental_model_revisit.md](../notes/2026_12_nvidia_rental_model_revisit.md).
