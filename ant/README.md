@@ -226,3 +226,6 @@ Per Alexey Fateev (@superalesha) on X, 27 Dec 2026 (diary, 30 Dec): Google DeepM
 
 ### 29 Dec 2026 — Martin Steinegger on Anthropic's use of Foldseek and a biology patent
 Per unusual_whales (@unusual_whales) on X, 29 Dec 2026 (diary, 30 Dec): AlphaFold2 coauthor Martin Steinegger says Anthropic used his free tool Foldseek to find DNA-cutting enzymes it is now seeking to patent, while Claude blocks his own biology research. This is a third-party claim, not checked against Steinegger's original statement or Anthropic. It extends the earlier dispute over Anthropic's biological patents (see 24 Dec). See diary/2026-12.md (30 Dec).
+
+### 30 Dec 2026 — Further public criticism of Anthropic over media coverage and product conduct
+On X, 30 Dec 2026 (diary, 31 Dec), Tim Sweeney (@TimSweeneyEpic) accused the New York Times of bias in favour of Anthropic and against Nvidia, OpenAI, Meta and open models. He quoted Jen Zhu (@jenzhuscott), who referred to Anthropic's "spyware gate" and lobbying. Jeremy (@Jeremybtc) posted a sarcastic list of complaints, including data theft, spyware, restricted research, user bans and weakened models. These are opinions and unverified third-party accusations, recorded here as signs of reputational risk. See diary/2026-12.md (31 Dec).

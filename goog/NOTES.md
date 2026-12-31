@@ -70,3 +70,6 @@ Per unusual_whales (@unusual_whales) on X, 28 Dec 2026 (diary, 30 Dec): Google d
 
 ### 29 Dec 2026 — Alphabet reportedly disclosed theft of code from two Gemini models
 Per unusual_whales (@unusual_whales) on X, 29 Dec 2026 (diary, 30 Dec): Alphabet says a hacker used an employee credential to copy code for Gemini 4 Hydrogen and Gemini 4 Carbon over Christmas, and disclosed it in its first SEC filing for a material cybersecurity incident. Third-party account, not checked against the SEC filing. The post refers to code and does not say whether model weights were taken. See diary/2026-12.md (30 Dec).
+
+### 30 Dec 2026 — Nikita Bier comments on a "Neon" leak and post-quantum deadlines
+Nikita Bier (@nikitabier) wrote on X, 30 Dec 2026 (diary, 31 Dec): "The annoying thing about Neon leaking is that the post-quantum deadlines for the world's critical infrastructure moved up from 6 months to yesterday." In a reply he wrote, "Oh, the smarter model got leaked instead of the dumber model?" The posts do not name Google; Neon is also the name of a Google Gemini model. This is an unverified third-party remark and does not establish what leaked. See diary/2026-12.md (31 Dec).
