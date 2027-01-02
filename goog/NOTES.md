@@ -73,3 +73,6 @@ Per unusual_whales (@unusual_whales) on X, 29 Dec 2026 (diary, 30 Dec): Alphabet
 
 ### 30 Dec 2026 — Nikita Bier comments on a "Neon" leak and post-quantum deadlines
 Nikita Bier (@nikitabier) wrote on X, 30 Dec 2026 (diary, 31 Dec): "The annoying thing about Neon leaking is that the post-quantum deadlines for the world's critical infrastructure moved up from 6 months to yesterday." In a reply he wrote, "Oh, the smarter model got leaked instead of the dumber model?" The posts do not name Google; Neon is also the name of a Google Gemini model. This is an unverified third-party remark and does not establish what leaked. See diary/2026-12.md (31 Dec).
+
+### 31 Dec 2026 — Third-party estimate that Google TPU shipments will roughly double in 2027
+[ellington (@not_ellington) on X](https://x.com/not_ellington/status/2138731100209807784), 31 Dec 2026 (diary, 2 Jan 2027), said Google is expected to roughly double annual TPU shipments from about 4.6 million in 2026 to about 9 million in 2027. The post also estimated that Nvidia is bringing on 3 million B300s and about 5 million Rubin/Ultra GPUs in 2027, and asked whether demand can absorb the supply. These are unverified third-party estimates with no underlying source given. See diary/2027-01.md (2 Jan 2027).

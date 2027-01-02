@@ -229,3 +229,6 @@ Per unusual_whales (@unusual_whales) on X, 29 Dec 2026 (diary, 30 Dec): AlphaFol
 
 ### 30 Dec 2026 — Further public criticism of Anthropic over media coverage and product conduct
 On X, 30 Dec 2026 (diary, 31 Dec), Tim Sweeney (@TimSweeneyEpic) accused the New York Times of bias in favour of Anthropic and against Nvidia, OpenAI, Meta and open models. He quoted Jen Zhu (@jenzhuscott), who referred to Anthropic's "spyware gate" and lobbying. Jeremy (@Jeremybtc) posted a sarcastic list of complaints, including data theft, spyware, restricted research, user bans and weakened models. These are opinions and unverified third-party accusations, recorded here as signs of reputational risk. See diary/2026-12.md (31 Dec).
+
+### 31 Dec 2026 — Anthropic researcher reportedly says superhuman AI could arrive by late 2027
+Per [unusual_whales (@unusual_whales) on X](https://x.com/unusual_whales/status/2138716066067226679), 31 Dec 2026 (diary, 2 Jan 2027): Anthropic safeguards researcher Tao Lin said superhuman AI could arrive by late 2027 and that "pretty much all humans on Earth will become permanently unemployable and will need to strictly rely on government welfare." This is a third-party account of an individual's forecast, not checked against the original statement, and is not presented as Anthropic's official position. See diary/2027-01.md (2 Jan 2027).
